@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ТИМ-ЭКСПО — импорт и экспорт для бизнеса (макет)</title>
+<meta name="description" content="Макет главной страницы ТИМ-ЭКСПО">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,400..700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FCFAF6}
+.rf{font-family:'Roboto Flex',sans-serif;font-variation-settings:'wdth' 85}
+a{color:inherit;text-decoration:none}
+a.nav:hover,a.more:hover{color:#3E6F8E}
+a.btn-red:hover{background:#7F1019}
+a.btn-ink:hover{background:#3A3A37}
+a.btn-line:hover{background:#1D1D1B;color:#FCFAF6}
+a.btn-milk:hover{background:#E9E4DA}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #3E6F8E;outline-offset:3px}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+@media (max-width:600px){.mob-hide{display:none!important}}
+@media (max-width:980px){.desk{display:none!important}.burger{display:flex!important}.hero-panel,.hero-legend{display:none!important}}
+a.fl:hover{color:#FCFAF6;text-decoration:underline}
+.mob-menu{display:none!important;position:fixed;inset:0;z-index:50;overflow-y:auto;flex-direction:column}
+.mob-menu:target{display:flex!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<div style="background:#1D1D1B;color:#FCFAF6;font:500 14px/1.4 Inter,sans-serif;padding:10px 20px;text-align:center">Черновик макета. Тексты в квадратных скобках и часть формулировок ещё уточняются.</div>
+<div style="font-family: Inter, sans-serif; color: #1D1D1B; background: #FCFAF6">
+
+
+<section style="position: relative; overflow: hidden">
+  <div class="hero-panel" aria-hidden="true" style="position: absolute; right: 0; top: 140px; bottom: 0; width: 40%; background: #669BBC; overflow: hidden"><img src="img/map.png" alt="" style="position: absolute; left: -18%; top: 130px; width: 135%; height: auto"></div>
+  <div style="font-family: Inter, sans-serif; color: #1D1D1B; position: relative">
+  <div class="desk" style="border-bottom: 1px solid #D8D4CB">
+    <div style="max-width: 1328px; margin: 0 auto; padding: 10px clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 28px; font-size: 14px; line-height: 20px; color: #4A5A66">
+      <span>Импорт и экспорт для юрлиц и ИП с 2020 года</span>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px">
+        <a class="nav" href="mailto:info@timexpo.ru">info@timexpo.ru</a>
+        <a class="nav" href="tel:+78622258666">+7 862 225-86-66</a>
+        <a class="nav" href="https://t.me/Abarina_timexpo">Telegram</a>
+        <a class="nav" href="#">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <header style="max-width: 1328px; margin: 0 auto; padding: 22px clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; align-items: center; gap: 16px 40px">
+    <a href="index.html" aria-label="ТИМ-ЭКСПО, на главную" style="display: flex; flex: 0 0 auto"><img src="img/logo.png" alt="ТИМ ЭКСПО" style="width: 160px; height: auto; display: block"></a>
+    <nav class="desk" aria-label="Основное меню" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; font-size: 16px; font-weight: 500; flex: 1 1 auto">
+      <a class="nav" href="#">О компании</a>
+      <a class="nav" href="import.html" style="display: flex; align-items: center; gap: 6px">Услуги<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg></a>
+      <a class="nav" href="#">Страны</a>
+      <a class="nav" href="#">Кейсы</a>
+      <a class="nav" href="#">Блог</a>
+      <a class="nav" href="#">Контакты</a>
+    </nav>
+    <div class="desk" style="display: flex; align-items: center; gap: 24px; flex: 0 0 auto">
+      <a class="nav" href="tel:+74951626600" style="font-size: 17px; font-weight: 600">+7 495 162-66-00</a>
+      <a class="btn-ink" href="#form" style="background: #1D1D1B; color: #FCFAF6; font-size: 15px; font-weight: 500; padding: 14px 24px; display: inline-block">Получить расчёт</a>
+    </div>
+    <div class="burger" style="display: none; margin-left: auto; gap: 8px; align-items: center">
+      <a href="tel:+74951626600" aria-label="Позвонить: +7 495 162-66-00" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: #9E1622">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="#FCFAF6" stroke-width="1.8" stroke-linejoin="round"></path></svg>
+      </a>
+      <a href="#menu" aria-label="Открыть меню" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #1D1D1B; box-sizing: border-box">
+        <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1h22M0 8h22M0 15h22" stroke="#1D1D1B" stroke-width="2"></path></svg>
+      </a>
+    </div>
+  </header>
+</div>
+  <div style="max-width: 1328px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); box-sizing: border-box; position: relative">
+    <div style="padding: clamp(40px, 7vw, 96px) 0 clamp(48px, 7vw, 104px); max-width: 760px">
+      <div style="display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">
+        <span style="width: 32px; height: 3px; background: #669BBC; display: block"></span>ВЭД-АГЕНТ ДЛЯ БИЗНЕСА
+      </div>
+      <h1 class="rf" style="margin: 28px 0 0; font-weight: 500; font-size: clamp(42px, 7vw, 96px); line-height: 1.0; letter-spacing: -0.04em">
+        <span style="display: block">ИМПОРТ И&nbsp;ЭКСПОРТ</span>
+        <span style="display: block; color: #9E1622">ПО ВСЕМУ МИРУ</span>
+      </h1>
+      <p style="margin: 32px 0 0; font-size: clamp(18px, 1.6vw, 20px); line-height: 1.5; max-width: 560px">Берёмся за&nbsp;сложные грузы. Отвечаем за&nbsp;сохранность до&nbsp;последнего километра.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px 16px; margin-top: 40px">
+        <a class="btn-red" href="#form" style="background: #9E1622; color: #FCFAF6; font-size: 16px; font-weight: 500; padding: 17px 30px">Получить расчёт</a>
+        <a class="btn-line" href="https://t.me/Abarina_timexpo" style="border: 1px solid #1D1D1B; font-size: 16px; font-weight: 500; padding: 16px 30px">Написать в Telegram</a>
+      </div>
+      <p style="margin: 20px 0 0; font-size: 15px; line-height: 1.5; color: #4A5A66">Расчёт бесплатный. Перезвоним в&nbsp;течение часа.</p>
+    </div>
+    <div class="hero-legend" style="display: flex; width: fit-content; margin: 0 0 28px auto; gap: 24px; padding: 10px 16px; background: #3E6F8E; font-size: 15px; font-weight: 500; color: #FCFAF6; flex-wrap: wrap">
+      <span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FCFAF6"></span>Россия</span>
+      <span style="display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FCFAF6; opacity: 0.75"></span>Направления, где уже работали</span>
+    </div>
+  </div>
+</section>
+
+
+<div style="background: #3E6F8E; color: #FCFAF6; overflow: hidden">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 36px; padding: 20px clamp(20px, 4vw, 56px); font-size: 15px; font-weight: 600; letter-spacing: 0.06em">
+    <span>ИМПОРТ ИЗ КИТАЯ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
+    <span>ЭКСПОРТ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
+    <span>ТАМОЖЕННОЕ ОФОРМЛЕНИЕ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
+    <span>СВОЯ КОМПАНИЯ В КИТАЕ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
+    <span>БРОКЕРЫ В УЗБЕКИСТАНЕ, АБХАЗИИ, ГРУЗИИ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
+    <span>ПОЕЗДКИ В КИТАЙ</span>
+  </div>
+</div>
+
+
+<section style="max-width: 1328px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) clamp(20px, 4vw, 56px) 0; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 64px">
+  <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+    <img src="img/ship.jpg" alt="Контейнеровоз с буксирами у причала" style="width: 100%; aspect-ratio: 560 / 330; object-fit: cover; display: block">
+    <img src="img/port.jpg" alt="Контейнерный терминал на закате" style="width: 70%; align-self: flex-end; aspect-ratio: 392 / 220; object-fit: cover; display: block">
+  </div>
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div style="display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">
+      <span style="width: 32px; height: 3px; background: #669BBC; display: block"></span>О КОМПАНИИ
+    </div>
+    <h2 class="rf" style="margin: 24px 0 0; font-weight: 500; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Ведём экспорт и&nbsp;импорт для юрлиц и&nbsp;ИП</h2>
+    <p style="margin: 28px 0 0; font-size: 17px; line-height: 1.6; max-width: 600px">Контракт, таможня и&nbsp;логистика — официально, с&nbsp;полным пакетом документов. Работаем с&nbsp;Китаем, СНГ и&nbsp;ЕАЭС, Бразилией, Египтом и&nbsp;другими странами.</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 32px; margin-top: 44px">
+      <div style="border-top: 3px solid #669BBC; padding-top: 18px">
+        <div class="rf" style="font-weight: 600; font-size: 24px; line-height: 1.1">С 2020 года</div>
+        <div style="margin-top: 8px; font-size: 15px; line-height: 1.5; color: #4A5A66">ведём экспорт и&nbsp;импорт для бизнеса</div>
+      </div>
+      <div style="border-top: 3px solid #669BBC; padding-top: 18px">
+        <div class="rf" style="font-weight: 600; font-size: 24px; line-height: 1.1">Гуанчжоу</div>
+        <div style="margin-top: 8px; font-size: 15px; line-height: 1.5; color: #4A5A66">своя компания в&nbsp;Китае: проверяем фабрики сами</div>
+      </div>
+      <div style="border-top: 3px solid #669BBC; padding-top: 18px">
+        <div class="rf" style="font-weight: 600; font-size: 24px; line-height: 1.1">По договору</div>
+        <div style="margin-top: 8px; font-size: 15px; line-height: 1.5; color: #4A5A66">берём на&nbsp;себя часть финансовых рисков</div>
+      </div>
+      <div style="border-top: 3px solid #669BBC; padding-top: 18px">
+        <div class="rf" style="font-weight: 600; font-size: 24px; line-height: 1.1">Лично</div>
+        <div style="margin-top: 8px; font-size: 15px; line-height: 1.5; color: #4A5A66">владелец контролирует каждую сделку</div>
+      </div>
+    </div>
+    <a class="more" href="#" style="display: inline-flex; margin-top: 40px; font-size: 16px; font-weight: 600; border-bottom: 2px solid #9E1622; padding-bottom: 4px">Подробнее о&nbsp;компании</a>
+  </div>
+</section>
+
+
+<section style="max-width: 1328px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 4vw, 56px) 0; box-sizing: border-box">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+    <div>
+      <div style="display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">
+        <span style="width: 32px; height: 3px; background: #669BBC; display: block"></span>УСЛУГИ
+      </div>
+      <h2 class="rf" style="margin: 24px 0 0; font-weight: 500; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Что мы делаем<br>для вашего бизнеса</h2>
+    </div>
+    <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5A66; max-width: 340px">Каждую сделку ведём от&nbsp;контракта до&nbsp;склада покупателя.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 48px">
+    <a href="import.html" style="grid-column: 1 / -1; background: #3E6F8E; color: #FCFAF6; display: flex; flex-wrap: wrap; align-items: stretch; min-height: 280px; overflow: hidden">
+      <div style="flex: 1 1 420px; min-width: 0; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: flex-end; gap: 16px">
+        <h3 class="rf" style="margin: 0; font-weight: 600; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; letter-spacing: -0.02em">Импорт в&nbsp;Россию</h3>
+        <p style="margin: 0; font-size: 18px; font-weight: 500; line-height: 1.5; max-width: 560px">Из&nbsp;Китая, ЕС, Турции и&nbsp;СНГ. Своя компания в&nbsp;Гуанчжоу: проверяем фабрику и&nbsp;товар до&nbsp;отгрузки.</p>
+        <span style="font-size: 16px; font-weight: 600; border-bottom: 2px solid #FCFAF6; width: fit-content; padding-bottom: 3px">Подробнее об&nbsp;импорте</span>
+      </div>
+      <div class="mob-hide" aria-hidden="true" style="flex: 0 1 340px; display: flex; align-items: center; justify-content: center; padding: 24px">
+        <svg width="130" height="200" viewBox="0 0 150 230" aria-hidden="true"><path d="M22 16l92 99-92 99" fill="none" stroke="#669BBC" stroke-width="30"></path></svg>
+      </div>
+    </a>
+    <a href="#" style="background: #1D1D1B; color: #FCFAF6; display: flex; flex-direction: column">
+      <img src="img/ship-top.jpg" alt="Контейнеровоз сверху" style="width: 100%; height: 200px; object-fit: cover; display: block">
+      <div style="padding: 28px; display: flex; flex-direction: column; gap: 12px">
+        <h3 class="rf" style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.1">Экспорт из&nbsp;России</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.5">Под наш контракт: возврат НДС, разрешительные документы оформляем на&nbsp;себя.</p>
+      </div>
+    </a>
+    <a href="#" style="background: #3E6F8E; color: #FCFAF6; display: flex; flex-direction: column">
+      <img src="img/rail.jpg" alt="Контейнеры на железнодорожном терминале" style="width: 100%; height: 200px; object-fit: cover; display: block">
+      <div style="padding: 28px; display: flex; flex-direction: column; gap: 12px">
+        <h3 class="rf" style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.1">Таможня за&nbsp;рубежом</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.5">Свои брокеры в&nbsp;Узбекистане, Абхазии и&nbsp;Грузии — оформим на&nbsp;стороне покупателя.</p>
+      </div>
+    </a>
+    <a href="#" style="background: #1D1D1B; color: #FCFAF6; display: flex; flex-direction: column">
+      <img src="img/meeting.jpg" alt="Деловая встреча" style="width: 100%; height: 200px; object-fit: cover; display: block">
+      <div style="padding: 28px; display: flex; flex-direction: column; gap: 12px">
+        <h3 class="rf" style="margin: 0; font-weight: 600; font-size: 28px; line-height: 1.1">Поездки в&nbsp;Китай</h3>
+        <p style="margin: 0; font-size: 16px; line-height: 1.5">Canton Fair и&nbsp;CIFF: встречи на&nbsp;фабриках, переводчик, отель и&nbsp;трансфер.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+
+<section style="max-width: 1328px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 4vw, 56px) 0; box-sizing: border-box">
+  <div style="display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">
+    <span style="width: 32px; height: 3px; background: #669BBC; display: block"></span>КАК РАБОТАЕМ
+  </div>
+  <h2 class="rf" style="margin: 24px 0 0; font-weight: 500; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Пять шагов от&nbsp;заявки до&nbsp;склада</h2>
+  <ol style="list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 32px 24px">
+    <li style="border-top: 1px solid #1D1D1B; padding-top: 20px">
+      <div class="rf" style="font-size: 40px; font-weight: 500; color: #9E1622; line-height: 1">1</div>
+      <div class="rf" style="margin-top: 20px; font-size: 24px; font-weight: 600">Заявка</div>
+      <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Расскажите, что и&nbsp;откуда везём. Перезвоним в&nbsp;течение часа.</p>
+    </li>
+    <li style="border-top: 1px solid #1D1D1B; padding-top: 20px">
+      <div class="rf" style="font-size: 40px; font-weight: 500; color: #9E1622; line-height: 1">2</div>
+      <div class="rf" style="margin-top: 20px; font-size: 24px; font-weight: 600">Расчёт</div>
+      <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Считаем логистику, пошлины и&nbsp;нашу работу. Сумму называем до&nbsp;договора.</p>
+    </li>
+    <li style="border-top: 1px solid #1D1D1B; padding-top: 20px">
+      <div class="rf" style="font-size: 40px; font-weight: 500; color: #9E1622; line-height: 1">3</div>
+      <div class="rf" style="margin-top: 20px; font-size: 24px; font-weight: 600">Договор</div>
+      <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Фиксируем цену, сроки и&nbsp;ответственность за&nbsp;груз.</p>
+    </li>
+    <li style="border-top: 1px solid #1D1D1B; padding-top: 20px">
+      <div class="rf" style="font-size: 40px; font-weight: 500; color: #9E1622; line-height: 1">4</div>
+      <div class="rf" style="margin-top: 20px; font-size: 24px; font-weight: 600">Поставка</div>
+      <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Проверяем товар, платим поставщику, везём и&nbsp;проходим таможню.</p>
+    </li>
+    <li style="border-top: 1px solid #1D1D1B; padding-top: 20px">
+      <div class="rf" style="font-size: 40px; font-weight: 500; color: #9E1622; line-height: 1">5</div>
+      <div class="rf" style="margin-top: 20px; font-size: 24px; font-weight: 600">Получение</div>
+      <p style="margin: 10px 0 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Груз на&nbsp;вашем складе, закрывающие документы у&nbsp;бухгалтера.</p>
+    </li>
+  </ol>
+</section>
+
+
+<section style="background: #3E6F8E; color: #FCFAF6; margin-top: clamp(72px, 9vw, 128px)">
+  <div style="max-width: 1328px; margin: 0 auto; padding: clamp(56px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px 32px">
+    <div>
+      <div class="rf" style="font-size: clamp(48px, 5vw, 72px); font-weight: 500; line-height: 1; letter-spacing: -0.03em">1000+</div>
+      <p style="margin: 14px 0 0; font-size: 16px; line-height: 1.5">внешнеторговых сделок провели с&nbsp;2020 года</p>
+    </div>
+    <div>
+      <div class="rf" style="font-size: clamp(48px, 5vw, 72px); font-weight: 500; line-height: 1; letter-spacing: -0.03em">95%</div>
+      <p style="margin: 14px 0 0; font-size: 16px; line-height: 1.5">клиентов приходят к&nbsp;нам снова</p>
+    </div>
+    <div>
+      <div class="rf" style="font-size: clamp(48px, 5vw, 72px); font-weight: 500; line-height: 1; letter-spacing: -0.03em">5</div>
+      <p style="margin: 14px 0 0; font-size: 16px; line-height: 1.5">офисов: Санкт-Петербург, Москва, Сочи, Челябинск, Гуанчжоу</p>
+    </div>
+    <div>
+      <div class="rf" style="font-size: clamp(48px, 5vw, 72px); font-weight: 500; line-height: 1; letter-spacing: -0.03em">1&nbsp;час</div>
+      <p style="margin: 14px 0 0; font-size: 16px; line-height: 1.5">чтобы перезвонить после заявки в&nbsp;рабочее время</p>
+    </div>
+  </div>
+</section>
+
+
+<section style="max-width: 1328px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 4vw, 56px) 0; box-sizing: border-box">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+    <div>
+      <div style="display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">
+        <span style="width: 32px; height: 3px; background: #669BBC; display: block"></span>КЕЙСЫ
+      </div>
+      <h2 class="rf" style="margin: 24px 0 0; font-weight: 500; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Что уже привезли и&nbsp;вывезли</h2>
+    </div>
+    <a class="more" href="#" style="font-size: 16px; font-weight: 600; border-bottom: 2px solid #9E1622; padding-bottom: 4px">Все кейсы</a>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 24px; margin-top: 48px">
+    <a href="#" style="display: flex; flex-direction: column; gap: 18px">
+      <img src="img/rail.jpg" alt="Контейнеры на терминале" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+      <span style="font-size: 14px; font-weight: 500; color: #3E6F8E">Импорт, Китай → Россия</span>
+      <h3 class="rf" style="margin: 0; font-size: 26px; font-weight: 600; line-height: 1.15">[Товар] для [тип клиента]</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Задача: [в чём была сложность]. Сделали: [что сделали]. Итог: [срок, объём].</p>
+    </a>
+    <a href="#" style="display: flex; flex-direction: column; gap: 18px">
+      <img src="img/ship-top.jpg" alt="Контейнеровоз сверху" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+      <span style="font-size: 14px; font-weight: 500; color: #3E6F8E">Экспорт, Россия → [страна]</span>
+      <h3 class="rf" style="margin: 0; font-size: 26px; font-weight: 600; line-height: 1.15">[Товар] для [тип клиента]</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Задача: [в чём была сложность]. Сделали: [что сделали]. Итог: [срок, объём].</p>
+    </a>
+    <a href="#" style="display: flex; flex-direction: column; gap: 18px">
+      <img src="img/port.jpg" alt="Контейнерный терминал на закате" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+      <span style="font-size: 14px; font-weight: 500; color: #3E6F8E">Таможня, [страна]</span>
+      <h3 class="rf" style="margin: 0; font-size: 26px; font-weight: 600; line-height: 1.15">[Товар] для [тип клиента]</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A5A66">Задача: [в чём была сложность]. Сделали: [что сделали]. Итог: [срок, объём].</p>
+    </a>
+  </div>
+</section>
+
+
+<section style="max-width: 1328px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 64px">
+  <div style="flex: 1 1 320px; min-width: 0">
+    <div style="display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em">
+      <span style="width: 32px; height: 3px; background: #669BBC; display: block"></span>ВОПРОСЫ
+    </div>
+    <h2 class="rf" style="margin: 24px 0 0; font-weight: 500; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Частые вопросы</h2>
+    <p style="margin: 20px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A66; max-width: 340px">Не нашли свой? Напишите в&nbsp;<a href="https://t.me/Abarina_timexpo" style="color: #3E6F8E; text-decoration: underline">Telegram</a>, ответим сегодня.</p>
+  </div>
+  <div style="flex: 2 1 560px; min-width: 0; border-top: 1px solid #1D1D1B">
+    <details open="" style="border-bottom: 1px solid #D8D4CB; padding: 22px 0">
+      <summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 19px; font-weight: 600; line-height: 1.4">Работаете с&nbsp;ИП?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; color: #9E1622">+</span></summary>
+      <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A66; max-width: 640px">Да, с&nbsp;ИП и&nbsp;юрлицами. Договор и&nbsp;закрывающие документы — такие&nbsp;же, как для крупной компании.</p>
+    </details>
+    <details style="border-bottom: 1px solid #D8D4CB; padding: 22px 0">
+      <summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 19px; font-weight: 600; line-height: 1.4">Сколько стоят ваши услуги?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; color: #9E1622">+</span></summary>
+      <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A66; max-width: 640px">Зависит от&nbsp;товара, страны и&nbsp;объёма. Наша работа — от&nbsp;[ЦЕНА]&nbsp;₽. Точную сумму назовём после бесплатного расчёта.</p>
+    </details>
+    <details style="border-bottom: 1px solid #D8D4CB; padding: 22px 0">
+      <summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 19px; font-weight: 600; line-height: 1.4">Привезёте товар под санкциями?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; color: #9E1622">+</span></summary>
+      <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A66; max-width: 640px">Да. Подберём законный маршрут и&nbsp;оформим документы так, чтобы груз прошёл таможню.</p>
+    </details>
+    <details style="border-bottom: 1px solid #D8D4CB; padding: 22px 0">
+      <summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 19px; font-weight: 600; line-height: 1.4">Кто отвечает, если груз повредят?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; color: #9E1622">+</span></summary>
+      <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A66; max-width: 640px">Мы. Ответственность за&nbsp;сохранность груза прописываем в&nbsp;договоре.</p>
+    </details>
+    <details style="border-bottom: 1px solid #D8D4CB; padding: 22px 0">
+      <summary style="display: flex; justify-content: space-between; gap: 24px; font-size: 19px; font-weight: 600; line-height: 1.4">Можно привезти одну партию?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; color: #9E1622">+</span></summary>
+      <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #4A5A66; max-width: 640px">Да. Берём и&nbsp;разовые поставки, и&nbsp;регулярные.</p>
+    </details>
+  </div>
+</section>
+
+
+<section id="form" style="background: #3E6F8E; color: #FCFAF6">
+  <div style="max-width: 1328px; margin: 0 auto; padding: clamp(56px, 7vw, 104px) clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
+    <div style="flex: 1 1 380px; min-width: 0">
+      <h2 class="rf" style="margin: 0; font-weight: 500; font-size: clamp(34px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.03em">Посчитаем вашу поставку</h2>
+      <p style="margin: 24px 0 0; font-size: 18px; line-height: 1.55; max-width: 460px">Оставьте телефон. Перезвоним в&nbsp;течение часа, спросим про груз и&nbsp;назовём цену. Расчёт бесплатный.</p>
+      <div style="margin-top: 32px; display: flex; flex-direction: column; gap: 8px; font-size: 16px">
+        <a href="tel:+74951626600" style="font-size: 22px; font-weight: 600">+7 495 162-66-00</a>
+        <a href="https://t.me/Abarina_timexpo" style="text-decoration: underline">Telegram: @Abarina_timexpo</a>
+      </div>
+    </div>
+    <form style="flex: 1 1 420px; min-width: 0; background: #FCFAF6; color: #1D1D1B; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Имя
+        <input type="text" placeholder="Как к вам обращаться" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B">
+      </label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Телефон
+        <input type="tel" placeholder="+7 (___) ___-__-__" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B">
+      </label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Что нужно
+        <select style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B">
+          <option>Импорт в Россию</option>
+          <option>Экспорт из России</option>
+          <option>Таможенное оформление</option>
+          <option>Поездка в Китай</option>
+          <option>Другое</option>
+        </select>
+      </label>
+      <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: #4A5A66">
+        <input type="checkbox" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #9E1622; flex: 0 0 auto">
+        <span>Согласен на&nbsp;обработку персональных данных по&nbsp;<a href="#" style="color: #3E6F8E; text-decoration: underline">политике конфиденциальности</a></span>
+      </label>
+      <button type="button" style="font: inherit; background: #9E1622; color: #FCFAF6; font-size: 16px; font-weight: 500; padding: 17px 30px; border: 0; cursor: pointer">Получить расчёт</button>
+    </form>
+  </div>
+</section>
+
+<footer style="font-family: Inter, sans-serif; background: #1D1D1B; color: #FCFAF6">
+  <div style="max-width: 1328px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) clamp(20px, 4vw, 56px) 32px; box-sizing: border-box">
+    <div style="display: flex; flex-wrap: wrap; gap: 48px 40px">
+      <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
+        <img src="img/logo-white.png" alt="ТИМ ЭКСПО" style="width: 170px; height: auto; display: block">
+        <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #C9D2D8; max-width: 300px">Ведём импорт и экспорт для бизнеса: от контракта до склада покупателя.</p>
+        <a class="btn-red" href="#form" style="background: #9E1622; color: #FCFAF6; font-size: 16px; font-weight: 500; padding: 15px 26px; display: inline-block">Получить расчёт</a>
+      </div>
+      <nav aria-label="Услуги" style="flex: 1 1 200px; min-width: 0">
+        <div class="rf" style="font-size: 20px; font-weight: 600">Услуги</div>
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 18px; font-size: 15px; line-height: 1.4; color: #C9D2D8">
+          <a class="fl" href="import.html">Импорт в Россию</a>
+          <a class="fl" href="#">Импорт из Китая</a>
+          <a class="fl" href="#">Экспорт из России</a>
+          <a class="fl" href="#">Таможенное оформление</a>
+          <a class="fl" href="#">Разрешения на импорт</a>
+          <a class="fl" href="#">Поездки в Китай</a>
+        </div>
+      </nav>
+      <nav aria-label="Компания" style="flex: 1 1 160px; min-width: 0">
+        <div class="rf" style="font-size: 20px; font-weight: 600">Компания</div>
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 18px; font-size: 15px; line-height: 1.4; color: #C9D2D8">
+          <a class="fl" href="#">О компании</a>
+          <a class="fl" href="#">Страны</a>
+          <a class="fl" href="#">Кейсы</a>
+          <a class="fl" href="#">Блог</a>
+          <a class="fl" href="#">Контакты</a>
+        </div>
+      </nav>
+      <div style="flex: 1 1 260px; min-width: 0">
+        <div class="rf" style="font-size: 20px; font-weight: 600">Контакты</div>
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 18px; font-size: 15px; line-height: 1.4; color: #C9D2D8">
+          <a class="fl" href="tel:+74951626600" style="font-size: 18px; font-weight: 600; color: #FCFAF6">+7 495 162-66-00</a>
+          <a class="fl" href="tel:+78622258666">+7 862 225-86-66</a>
+          <a class="fl" href="mailto:info@timexpo.ru">info@timexpo.ru</a>
+          <a class="fl" href="https://t.me/Abarina_timexpo">Telegram: @Abarina_timexpo</a>
+          <a class="fl" href="#">WhatsApp</a>
+          <span style="margin-top: 6px">Офисы: Санкт-Петербург, Москва, Сочи, Челябинск, Гуанчжоу</span>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top: 56px; padding-top: 24px; border-top: 1px solid #3A3A37; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; font-size: 13px; line-height: 1.6; color: #AEB8BF">
+      <div style="flex: 1 1 520px; min-width: 0">
+        <div>ООО «ТИМ-ЭКСПО», ИНН [ИНН], ОГРН [ОГРН]</div>
+        <div>192077, Санкт-Петербург, Советский пр., д. 39, к. 1, стр. 1, пом. 11-Н</div>
+        <div>© 2020–2026 ТИМ-ЭКСПО</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <a class="fl" href="#">Политика обработки персональных данных</a>
+        <a class="fl" href="#">Согласие на использование cookie</a>
+        <a class="fl" href="#">Антикоррупционная оговорка</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+<div id="menu" class="mob-menu" role="dialog" aria-label="Меню" style="box-sizing: border-box; background: #3E6F8E; color: #FCFAF6; font-family: Inter, sans-serif; display: flex; flex-direction: column; padding: 0 20px 24px">
+  <div style="display: flex; align-items: center; justify-content: space-between; padding: 22px 0">
+    <img src="img/logo-white.png" alt="ТИМ ЭКСПО" style="width: 140px; height: auto; display: block">
+    <a href="#top" aria-label="Закрыть меню" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #FCFAF6; box-sizing: border-box">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M1 1l16 16M17 1L1 17" stroke="#FCFAF6" stroke-width="2"></path></svg>
+    </a>
+  </div>
+  <nav aria-label="Основное меню" style="display: flex; flex-direction: column; margin-top: 8px">
+    <a href="import.html" class="rf" style="font-size: 26px; font-weight: 500; padding: 10px 0; border-bottom: 1px solid #5E8BA8">Услуги</a>
+    <div style="display: flex; flex-direction: column; gap: 4px; padding: 6px 0 10px; border-bottom: 1px solid #5E8BA8; font-size: 16px">
+      <a href="import.html" style="padding: 8px 0">Импорт в Россию</a>
+      <a href="#" style="padding: 8px 0">Импорт из Китая</a>
+      <a href="#" style="padding: 8px 0">Экспорт из России</a>
+      <a href="#" style="padding: 8px 0">Таможенное оформление</a>
+    </div>
+    <a href="#" class="rf" style="font-size: 26px; font-weight: 500; padding: 10px 0; border-bottom: 1px solid #5E8BA8">О компании</a>
+    <a href="#" class="rf" style="font-size: 26px; font-weight: 500; padding: 10px 0; border-bottom: 1px solid #5E8BA8">Страны</a>
+    <a href="#" class="rf" style="font-size: 26px; font-weight: 500; padding: 10px 0; border-bottom: 1px solid #5E8BA8">Кейсы</a>
+    <a href="#" class="rf" style="font-size: 26px; font-weight: 500; padding: 10px 0; border-bottom: 1px solid #5E8BA8">Блог</a>
+    <a href="#" class="rf" style="font-size: 26px; font-weight: 500; padding: 10px 0; border-bottom: 1px solid #5E8BA8">Контакты</a>
+  </nav>
+  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px">
+    <a href="tel:+74951626600" style="font-size: 20px; font-weight: 600">+7 495 162-66-00</a>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+      <a href="https://t.me/Abarina_timexpo" style="border: 1px solid #FCFAF6; padding: 13px 0; text-align: center; font-size: 15px; font-weight: 500">Telegram</a>
+      <a href="#" style="border: 1px solid #FCFAF6; padding: 13px 0; text-align: center; font-size: 15px; font-weight: 500">WhatsApp</a>
+    </div>
+    <a href="index.html#form" style="background: #9E1622; color: #FCFAF6; padding: 16px 0; text-align: center; font-size: 16px; font-weight: 500">Получить расчёт</a>
+  </div>
+</div>
+</body>
+</html>
