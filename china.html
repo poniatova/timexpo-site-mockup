@@ -25,6 +25,19 @@ a.fl:hover{color:#FCFAF6;text-decoration:underline}
 .mob-menu:target{display:flex!important}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.ck{position:fixed;left:16px;bottom:16px;z-index:40;box-sizing:border-box;max-width:380px;background:#FFFFFF;color:#1D1D1B;border:1px solid #D8D4CB;box-shadow:0 8px 28px rgba(29,29,27,.14);padding:18px 18px 16px;font:14px/1.5 Inter,sans-serif;opacity:0;transform:translateY(16px);transition:opacity .25s ease,transform .25s ease}
+.ck.on{opacity:1;transform:none}
+.ck[hidden]{display:none}
+.ck p{margin:0}
+.ck a{color:#3E6F8E;text-decoration:underline}
+.ck__b{display:flex;gap:8px;margin-top:14px}
+.ck__b button{flex:1 1 0;font:inherit;font-size:14px;font-weight:500;min-height:44px;padding:10px 12px;cursor:pointer;border:1px solid #1D1D1B}
+.ck__ok{background:#1D1D1B;color:#FCFAF6}.ck__ok:hover{background:#3A3A37}
+.ck__no{background:transparent;color:#1D1D1B}.ck__no:hover{background:#F0ECE3}
+@media (max-width:600px){.ck{left:12px;right:12px;bottom:12px;max-width:none;padding:14px}}
+@media (prefers-reduced-motion:reduce){.ck{transition:none}}
+button.fl{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
 </style>
 </head>
 <body id="top">
@@ -268,7 +281,7 @@ html{scroll-behavior:smooth}
       </label>
       <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: #4A5A66">
         <input type="checkbox" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #9E1622; flex: 0 0 auto">
-        <span>Согласен на&nbsp;обработку персональных данных по&nbsp;<a href="#" style="color: #3E6F8E; text-decoration: underline">политике конфиденциальности</a></span>
+        <span>Даю <a href="contact-information/personal-data-consent/" style="color: #3E6F8E; text-decoration: underline">согласие на&nbsp;обработку персональных данных</a></span>
       </label>
       <button type="button" style="font: inherit; background: #9E1622; color: #FCFAF6; font-size: 16px; font-weight: 500; padding: 17px 30px; border: 0; cursor: pointer">Рассчитать импорт</button>
     </form>
@@ -327,8 +340,9 @@ html{scroll-behavior:smooth}
         <div>© 2020–2026 ТИМ-ЭКСПО</div>
       </div>
       <div style="display: flex; flex-direction: column; gap: 4px">
-        <a class="fl" href="#">Политика обработки персональных данных</a>
-        <a class="fl" href="#">Согласие на использование cookie</a>
+        <a class="fl" href="contact-information/privacy-policy/">Политика конфиденциальности</a>
+        <a class="fl" href="contact-information/personal-data-consent/">Согласие на обработку персональных данных</a>
+        <button type="button" class="fl" data-ck-open>Настройки cookie</button>
         <a class="fl" href="#">Антикоррупционная оговорка</a>
       </div>
     </div>
@@ -365,5 +379,26 @@ html{scroll-behavior:smooth}
     <a href="index.html#form" style="background: #9E1622; color: #FCFAF6; padding: 16px 0; text-align: center; font-size: 16px; font-weight: 500">Получить расчёт</a>
   </div>
 </div>
+
+<div class="ck" id="ck" role="region" aria-label="Cookie" hidden>
+  <p>Мы используем cookie. Если разрешите, включим Яндекс Метрику, чтобы видеть, какие страницы полезны. <a href="contact-information/privacy-policy/#cookie">Подробнее</a></p>
+  <div class="ck__b"><button type="button" class="ck__ok" data-ck="all">Принять</button><button type="button" class="ck__no" data-ck="necessary">Отклонить</button></div>
+</div>
+<script>
+(function(){
+  var K='tx-cookie', YEAR=365*864e5, el=document.getElementById('ck');
+  function get(){try{var v=JSON.parse(localStorage.getItem(K));if(v&&Date.now()-v.t<YEAR)return v.c}catch(e){}return null}
+  function set(c){try{localStorage.setItem(K,JSON.stringify({c:c,t:Date.now()}))}catch(e){}}
+  function metrika(){ /* На рабочем сайте здесь запускается счётчик Яндекс Метрики — только после «Принять» */ }
+  function show(){if(!el.hidden)return;el.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('on')})})}
+  function hide(){el.classList.remove('on');el.hidden=true}
+  el.addEventListener('click',function(e){var c=e.target.getAttribute('data-ck');if(!c)return;set(c);hide();if(c==='all')metrika()});
+  document.querySelectorAll('[data-ck-open]').forEach(function(b){b.addEventListener('click',show)});
+  var c=get(); if(c==='all'){metrika();return} if(c)return;
+  var t=setTimeout(show,6000);
+  function onScroll(){if(window.scrollY>300){clearTimeout(t);removeEventListener('scroll',onScroll);show()}}
+  addEventListener('scroll',onScroll,{passive:true});
+})();
+</script>
 </body>
 </html>
