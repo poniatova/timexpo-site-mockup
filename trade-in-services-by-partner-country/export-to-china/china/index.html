@@ -199,24 +199,50 @@ button.fl{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:p
 
 
 <section style="max-width: 1328px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 4vw, 56px) 0; box-sizing: border-box">
-  <h2 class="rf" style="margin: 0; font-weight: 500; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Белый импорт вместо карго</h2>
-  <p style="margin: 20px 0 0; font-size: 17px; line-height: 1.6; color: #4A5A66; max-width: 680px">Карго дешевле на&nbsp;старте, но&nbsp;товар приходит без документов на&nbsp;вашу компанию. С&nbsp;белым импортом с&nbsp;ним можно работать открыто.</p>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 44px">
-    <div style="border: 1px solid #D8D4CB; border-radius: 12px; padding: 28px">
-      <h3 class="rf" style="margin: 0; font-size: 22px; font-weight: 600; color: #4A5A66">Карго</h3>
-      <ul style="margin: 18px 0 0; padding-left: 20px; font-size: 16px; line-height: 1.6; color: #4A5A66">
-        <li>Груз оформляет перевозчик, документов на&nbsp;ваш товар нет</li>
-        <li>НДС не&nbsp;принять к&nbsp;вычету</li>
-        <li>Сложно продавать на&nbsp;маркетплейсах и&nbsp;участвовать в&nbsp;тендерах</li>
-      </ul>
+  <style>
+  .cmp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px 64px; align-items: start }
+  .cmp__head { position: sticky; top: 32px }
+  .cmp__t { display: grid; grid-template-columns: minmax(110px, 0.7fr) minmax(0, 1fr) minmax(0, 1fr) }
+  .cmp__t > div { padding: 22px 24px; font-size: 16px; line-height: 1.55; border-top: 1px solid #D8D4CB }
+  .cmp__t > .cmp__h { border-top: 0; padding-top: 28px; padding-bottom: 24px }
+  .cmp__t > .cmp__hc { font-size: clamp(26px, 2.6vw, 36px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; color: #4A5A66 }
+  .cmp__t > .cmp__hw { background: #9E1622; color: #FCFAF6; border-radius: 12px 12px 0 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.05 }
+  .cmp__lab { color: #1D1D1B; font-weight: 600; padding-left: 0 !important }
+  .cmp__num { display: block; color: #9E1622; font-size: 15px; font-weight: 600; margin-bottom: 6px }
+  .cmp__c { color: #4A5A66 }
+  .cmp__w { background: #9E1622; color: #FCFAF6; border-top-color: rgba(252,250,246,.28) !important }
+  .cmp__w--last { border-radius: 0 0 12px 12px; padding-bottom: 30px !important }
+  .cmp__tag { display: none }
+  @media (max-width: 900px) { .cmp { grid-template-columns: 1fr } .cmp__head { position: static } }
+  @media (max-width: 640px) {
+    .cmp__t { grid-template-columns: 1fr }
+    .cmp__t > .cmp__h, .cmp__t > .cmp__h0 { display: none }
+    .cmp__t > div { border-top: 0; padding: 14px 20px }
+    .cmp__lab { padding: 28px 0 10px !important; border-top: 1px solid #D8D4CB !important }
+    .cmp__h + .cmp__h + .cmp__lab { border-top: 0 !important; padding-top: 0 !important }
+    .cmp__c { background: #EFECE6; border-radius: 12px 12px 0 0 }
+    .cmp__w, .cmp__w--last { border-radius: 0 0 12px 12px; padding-bottom: 16px !important }
+    .cmp__tag { display: block; font-size: 13px; font-weight: 600; margin-bottom: 4px; opacity: .75 }
+  }
+  </style>
+  <div class="cmp">
+    <div class="cmp__head">
+      <h2 class="rf" style="margin: 0; font-weight: 500; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.04; letter-spacing: -0.03em">Белый импорт вместо карго</h2>
+      <p style="margin: 20px 0 0; font-size: 17px; line-height: 1.6; color: #4A5A66">Карго дешевле на&nbsp;старте, но&nbsp;товар приходит без документов на&nbsp;вашу компанию. С&nbsp;белым импортом с&nbsp;ним можно работать открыто.</p>
     </div>
-    <div style="background: #EFECE6; border-radius: 12px; padding: 28px">
-      <h3 class="rf" style="margin: 0; font-size: 22px; font-weight: 600; color: #1D1D1B">Белый импорт с&nbsp;ТИМ-ЭКСПО</h3>
-      <ul style="margin: 18px 0 0; padding-left: 20px; font-size: 16px; line-height: 1.6; color: #1D1D1B">
-        <li>Таможенная декларация, сертификаты и&nbsp;закрывающие документы</li>
-        <li>НДС, уплаченный на&nbsp;таможне, можно принять к&nbsp;вычету</li>
-        <li>Товар можно продавать где угодно, в&nbsp;том числе на&nbsp;маркетплейсах</li>
-      </ul>
+    <div class="cmp__t rf">
+      <div class="cmp__h cmp__h0" aria-hidden="true"></div>
+      <div class="cmp__h cmp__hc">Карго</div>
+      <div class="cmp__h cmp__hw">Белый импорт</div>
+      <div class="cmp__lab"><span class="cmp__num">01</span>Документы</div>
+      <div class="cmp__c"><span class="cmp__tag">Карго</span>Груз оформляет перевозчик, документов на&nbsp;ваш товар нет</div>
+      <div class="cmp__w"><span class="cmp__tag">Белый импорт</span>Декларация, сертификаты и&nbsp;закрывающие документы на&nbsp;вашу компанию</div>
+      <div class="cmp__lab"><span class="cmp__num">02</span>НДС</div>
+      <div class="cmp__c"><span class="cmp__tag">Карго</span>Вычета НДС нет</div>
+      <div class="cmp__w"><span class="cmp__tag">Белый импорт</span>НДС, уплаченный на&nbsp;таможне, можно принять к&nbsp;вычету</div>
+      <div class="cmp__lab"><span class="cmp__num">03</span>Где продавать</div>
+      <div class="cmp__c"><span class="cmp__tag">Карго</span>Сложно выйти на&nbsp;маркетплейсы и&nbsp;в&nbsp;тендеры</div>
+      <div class="cmp__w cmp__w--last"><span class="cmp__tag">Белый импорт</span>Где угодно, в&nbsp;том числе на&nbsp;маркетплейсах</div>
     </div>
   </div>
 </section>
