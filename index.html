@@ -29,6 +29,12 @@ a.fl:hover{color:#FCFAF6;text-decoration:underline}
 .mob-menu:target{display:flex!important}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.tick{overflow:hidden}
+.tick__track{display:flex;width:max-content;animation:tick 45s linear infinite}
+.tick:hover .tick__track{animation-play-state:paused}
+.tick__group{display:flex;flex:none;align-items:center;gap:36px;padding-right:36px}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tick__track{animation:none;width:auto}.tick__group{flex-wrap:wrap;white-space:normal;padding:0 clamp(20px,4vw,56px);gap:12px 36px}.tick__group[aria-hidden]{display:none}}
 </style>
 </head>
 <body id="top">
@@ -108,13 +114,8 @@ html{scroll-behavior:smooth}
 
 
 <div style="background: #3E6F8E; color: #FCFAF6; overflow: hidden">
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 36px; padding: 20px clamp(20px, 4vw, 56px); font-size: 15px; font-weight: 600; letter-spacing: 0.06em">
-    <span>ИМПОРТ В РОССИЮ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
-    <span>ИМПОРТ ИЗ КИТАЯ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
-    <span>ЭКСПОРТ ИЗ РОССИИ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
-    <span>КАЗАХСТАН: ИМПОРТ И ЭКСПОРТ</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
-    <span>СНГ И ЕАЭС</span><span class="mob-hide" aria-hidden="true" style="color: #A9C7DA">›</span>
-    <span>МЕЖДУНАРОДНАЯ ЛОГИСТИКА</span>
+  <div class="tick" style="padding: 20px 0; font-size: 15px; font-weight: 600; letter-spacing: 0.06em; white-space: nowrap">
+    <div class="tick__track"><div class="tick__group"><span>ИМПОРТ В РОССИЮ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>ИМПОРТ ИЗ КИТАЯ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>ЭКСПОРТ ИЗ РОССИИ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>КАЗАХСТАН: ИМПОРТ И ЭКСПОРТ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>СНГ И ЕАЭС</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>МЕЖДУНАРОДНАЯ ЛОГИСТИКА</span><span aria-hidden="true" style="color: #A9C7DA">›</span></div><div class="tick__group" aria-hidden="true"><span>ИМПОРТ В РОССИЮ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>ИМПОРТ ИЗ КИТАЯ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>ЭКСПОРТ ИЗ РОССИИ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>КАЗАХСТАН: ИМПОРТ И ЭКСПОРТ</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>СНГ И ЕАЭС</span><span aria-hidden="true" style="color: #A9C7DA">›</span><span>МЕЖДУНАРОДНАЯ ЛОГИСТИКА</span><span aria-hidden="true" style="color: #A9C7DA">›</span></div></div>
   </div>
 </div>
 
