@@ -266,21 +266,21 @@ button.fl{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:p
         <a href="https://t.me/Abarina_timexpo" target="_blank" rel="noopener" style="text-decoration: underline">Telegram: @Abarina_timexpo</a>
       </div>
     </div>
-    <form style="flex: 1 1 420px; min-width: 0; background: #FCFAF6; color: #1D1D1B; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Имя
-        <input type="text" placeholder="Как к вам обращаться" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B">
+    <form data-lead-form novalidate style="flex: 1 1 420px; min-width: 0; background: #FCFAF6; color: #1D1D1B; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500"><span>Имя <span aria-hidden="true" style="color: #9E1622">*</span></span>
+        <input type="text" name="name" required autocomplete="name" placeholder="Как к вам обращаться" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B">
       </label>
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Телефон
-        <input type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B">
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500"><span>Телефон <span aria-hidden="true" style="color: #9E1622">*</span></span>
+        <input type="tel" name="phone" required autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B">
       </label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 500">Комментарий
-        <textarea rows="3" placeholder="Например: оборудование из Китая, около 2 тонн, доставка в Челябинск" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B; line-height: 1.5; resize: vertical"></textarea>
+        <textarea name="comment" rows="3" placeholder="Например: оборудование из Китая, около 2 тонн, доставка в Челябинск" style="font: inherit; font-size: 16px; font-weight: 400; padding: 14px 16px; border: 1px solid #8A949B; background: #FFFFFF; color: #1D1D1B; line-height: 1.5; resize: vertical"></textarea>
       </label>
       <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: #4A5A66">
-        <input type="checkbox" style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #9E1622; flex: 0 0 auto">
+        <input type="checkbox" name="consent" required style="width: 20px; height: 20px; margin: 1px 0 0; accent-color: #9E1622; flex: 0 0 auto">
         <span>Даю <a href="../../contact-information/personal-data-consent/" style="color: #3E6F8E; text-decoration: underline">согласие на&nbsp;обработку персональных данных</a></span>
       </label>
-      <button type="button" style="font: inherit; background: #9E1622; color: #FCFAF6; font-size: 16px; font-weight: 500; padding: 17px 30px; border: 0; cursor: pointer">Рассчитать импорт</button>
+      <button type="submit" style="font: inherit; background: #9E1622; color: #FCFAF6; font-size: 16px; font-weight: 500; padding: 17px 30px; border: 0; cursor: pointer">Рассчитать импорт</button>
     </form>
   </div>
 </section>
@@ -397,5 +397,6 @@ button.fl{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:p
   addEventListener('scroll',onScroll,{passive:true});
 })();
 </script>
+<script src="../../js/form.js" defer></script>
 </body>
 </html>
